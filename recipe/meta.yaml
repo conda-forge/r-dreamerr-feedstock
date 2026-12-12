@@ -3,7 +3,7 @@
 
 package:
   name: r-dreamerr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 590b609009bac8d04ad363b0c067806f5c13870aaef2b42aa8764f74e2040178
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
